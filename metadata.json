@@ -1,0 +1,6 @@
+{
+  "name": "AI eBook Creator",
+  "description": "A web app that allows a user to input a single topic or title, and automatically generates a complete eBook document using Gemini AI. The app generates an outline, chapter content, and images, presenting it in a live preview ready for download.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
