@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.local
+*.bak
+extracted_source/
+android/build/
+android/.gradle/
+android/app/build/
+android/local.properties
+android/.idea/
+*.iml
